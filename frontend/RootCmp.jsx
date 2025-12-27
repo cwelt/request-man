@@ -1,3 +1,4 @@
+import React from "react";
 import { AppHeader } from "./cmps/AppHeader.jsx";
 import { Home } from "./cmps/Home.jsx";
 
